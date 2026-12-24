@@ -1,0 +1,41 @@
+[
+  {
+    "bookSourceName": "台灣小說網（翻譯中繼）",
+    "bookSourceUrl": "https://twkan.com",
+    "bookSourceGroup": "境外·翻譯中繼",
+    "bookSourceType": 0,
+    "customOrder": 0,
+    "enabled": true,
+    "enabledExplore": false,
+    "weight": 0,
+    "header": "{\"User-Agent\":\"Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36\"}",
+    "searchUrl": "https://twkan.com/search?searchkey={{key}}&searchtype=all",
+    "ruleSearch": {
+      "bookList": "#article_list_content li",
+      "name": "h3 a:last-child@text",
+      "author": ".labelbox label:first-child@text",
+      "intro": "ol.ellipsis_2@text",
+      "kind": ".labelbox label:nth-child(2)@text",
+      "lastChapter": ".zxzj a@text",
+      "bookUrl": "a.btn-tp@href",
+      "coverUrl": "img@data-src"
+    },
+    "ruleBookInfo": {
+      "name": ".booknav2 h1@text",
+      "author": ".booknav2 p:contains(作者) a@text",
+      "intro": "#tab_info .navtxt p@text",
+      "kind": ".booknav2 p:contains(分類) a@text",
+      "coverUrl": ".bookcover img@src",
+      "tocUrl": ".addbtn a.btn:first-child@href"
+    },
+    "ruleToc": {
+      "chapterList": "#allchapter ul li a",
+      "chapterName": "@text",
+      "chapterUrl": "@href"
+    },
+    "ruleContent": {
+      "content": "#txtcontent0@html",
+      "title": "title@text"
+    }
+  }
+]
